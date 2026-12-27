@@ -170,6 +170,15 @@ npm run build
 ---
 
 ## Screenshots
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/b3bcdac6-8339-47a2-b5a2-134312a38a16" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/b5aabbd3-e3a4-424a-9ace-4de352c84288" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/1234ed3b-05ae-4bc0-8deb-52a8b5c13592" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/207179e8-9f47-478d-b65b-750ebeb410fe" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/58ce2b07-5471-4a4a-a4d6-e3d7d24d571b" />
+
+
+
+
 
 <!-- Add your screenshots manually here -->
 - Home page & Guest Chat
