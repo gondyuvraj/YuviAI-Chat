@@ -1,0 +1,89 @@
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-app: #12110d;
+  --bg-sidebar: #181611;
+  --bg-surface: #201d16;
+  --bg-surface-hover: #2a261c;
+  --bg-elevated: #262219;
+  --bg-user-bubble: #332b16;
+  --bg-input: #1b1812;
+  --bg-code: #11100c;
+  --bg-glass: rgba(18, 17, 13, 0.86);
+
+  --border-subtle: rgba(250, 204, 21, 0.14);
+  --border-strong: rgba(250, 204, 21, 0.28);
+  --border-focus: #facc15;
+
+  --text-primary: #f8f4e8;
+  --text-secondary: #c2b9a3;
+  --text-muted: #8f8670;
+
+  --accent: #facc15;
+  --accent-hover: #fde047;
+  --accent-soft: rgba(250, 204, 21, 0.14);
+  --accent-gradient: linear-gradient(135deg, #facc15 0%, #f59e0b 100%);
+  --accent-ink: #1c1600;
+
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --success: #4ade80;
+  --warning: #fbbf24;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.48);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg-app: #fcf9f0;
+  --bg-sidebar: #fffdf7;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f6efda;
+  --bg-elevated: #ffffff;
+  --bg-user-bubble: #fef3c7;
+  --bg-input: #ffffff;
+  --bg-code: #f7f3e8;
+  --bg-glass: rgba(252, 249, 240, 0.88);
+
+  --border-subtle: #e8dfc7;
+  --border-strong: #d8caa2;
+  --border-focus: #d97706;
+
+  --text-primary: #1f1b12;
+  --text-secondary: #5c5240;
+  --text-muted: #7c7059;
+
+  --accent: #d97706;
+  --accent-hover: #b45309;
+  --accent-soft: rgba(245, 158, 11, 0.15);
+  --accent-gradient: linear-gradient(135deg, #facc15 0%, #f59e0b 100%);
+  --accent-ink: #1f1600;
+
+  --danger: #dc2626;
+  --danger-soft: rgba(220, 38, 38, 0.08);
+  --success: #16a34a;
+  --warning: #b45309;
+
+  --shadow-sm: 0 1px 2px rgba(31, 27, 18, 0.06);
+  --shadow-md: 0 8px 24px rgba(31, 27, 18, 0.08);
+  --shadow-lg: 0 16px 40px rgba(31, 27, 18, 0.12);
+}
+
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --sidebar-width: 280px;
+  --chat-max-width: 820px;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  --transition-fast: 140ms ease;
+  --transition-base: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
